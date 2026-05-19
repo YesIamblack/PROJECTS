@@ -1,0 +1,22 @@
+name: lean_hiring_ecosystem
+packages:
+  - profile
+  - search
+  - admin
+  - packages/**
+
+command:
+  bootstrap:
+    usePubspecOverrides: true
+
+scripts:
+  bootstrap:
+    run: melos bootstrap
+  analyze:
+    run: melos exec -c 1 -- flutter analyze
+  test:
+    run: melos exec -c 1 -- flutter test
+  clean:
+    run: melos exec -- flutter clean
+  pub_get:
+    run: melos exec -- flutter pub get

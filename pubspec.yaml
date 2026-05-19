@@ -1,0 +1,20 @@
+name: lean_hiring_ecosystem
+description: "Lean Hiring Ecosystem Monorepo Workspace"
+publish_to: 'none'
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependency_overrides:
+  core:
+    path: packages/core
+  models:
+    path: packages/models
+  firebase_layer:
+    path: packages/firebase_layer
+  repositories:
+    path: packages/repositories
+  ui_kit:
+    path: packages/ui_kit
+  shared_testing:
+    path: packages/shared_testing
